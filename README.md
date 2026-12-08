@@ -26,35 +26,11 @@ Built a browser-based workspace where multiple users can edit the same document 
 
 [Source Code](https://github.com/Tech-Achintya/collaborative-editor) · [Live Demo](https://workspace-collaborative.vercel.app/)
 
-### 4. CUIMS Clear — Browser Extension
-
-A student-built extension for viewing attendance, tracking marks, forecasting semester attendance, and organizing coursework from the browser toolbar. Available for Chrome and Firefox.
-
-[Source Code](https://github.com/Tech-Achintya/CUIMS-CLEAR) · [Chrome Web Store](https://chromewebstore.google.com/detail/amlobigbjldbogimakmfndkdaekcdbkf) · [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/cuims-clear/)
-
 ### 5. CineSearch — Elasticsearch Movie Search
 
 Built a full-stack movie search app to explore how Elasticsearch handles relevance and indexing. It supports autocomplete, fuzzy matching, filters, aggregations, and highlighted results.
 
 [Source Code](https://github.com/Tech-Achintya/elasticsearch-movie-search)
-
-### More Recent Work
-
-| Project | What it explores |
-| --- | --- |
-| [gRPC E-Commerce](https://github.com/Tech-Achintya/grpc-ecommerce) | E-commerce service communication using gRPC and Protocol Buffers. |
-| [Campus Lost & Found](https://github.com/Tech-Achintya/Lost-and-found) | A React, Express, and MongoDB app for reporting and searching campus lost-and-found items. |
-| [Student Management System](https://github.com/Tech-Achintya/Student-management-system) | A student management application built with Java and Spring Boot. |
-| [Personal Portfolio](https://github.com/Tech-Achintya/Tech-Achintya.github.io) | A React and Vite site deployed to GitHub Pages via GitHub Actions. [Visit site](https://achinty.me/) |
-
-## Experience
-
-**Java Developer Intern · Skill Manthan**  
-May–July 2026
-
-- Developed REST API features for product, user, and order modules using Java, Spring Boot, Hibernate, and PostgreSQL.
-- Secured endpoints with Spring Security, JWT, role-based access control, BCrypt password hashing, and request validation.
-- Reviewed code with teammates and helped diagnose backend defects.
 
 ## Technical Skills
 

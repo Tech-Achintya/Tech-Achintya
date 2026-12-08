@@ -1,145 +1,80 @@
-<h1 align="center">Hi, I'm Achintya Srivastava 👋</h1>
+# Hi, I'm Achintya Srivastava
 
-<p align="center">
-  <b>Java Backend Developer</b> · Spring Boot · Real-Time Systems · Competitive Programmer
-</p>
+**Java Backend Developer · Computer Science and Engineering undergraduate at Chandigarh University**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/achintya-srivastava-9a5447326/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:achintya26022006@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://leetcode.com/u/_yeahSure_/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-  <a href="https://x.com/AchintyaSr75952"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
- 
-</p>
+I build backend systems with Java and Spring Boot. My recent work includes a multi-tenant API gateway that reloads routes without restarting and a student marketplace where a database migration and Redis caching brought median read latency from 400 ms to 150 ms.
 
----
+[Portfolio](https://achinty.me/) · [LinkedIn](https://www.linkedin.com/in/achintya-srivastava-9a5447326/) · [LeetCode](https://leetcode.com/u/_yeahSure_/) · [Email](mailto:achintya26022006@gmail.com)
 
-## 🚀 About Me
+## Projects
 
-I'm a Computer Science undergraduate (B.E. CSE, Chandigarh University, expected 2028) who enjoys building **production-style backend systems** and solving hard algorithmic problems.
+### 1. GateKeeper — Multi-Tenant API Gateway
 
-- ☕ Build RESTful APIs and secure services with **Java, Spring Boot, Spring Security and PostgreSQL**
-- ⚡ Deploy **real-time systems** using WebSockets, SSE and **CRDT-based synchronization (Yjs)**
-- 🔐 Implement **JWT and OAuth2 authentication** with role-based access control
-- 🧠 Solved **900+ LeetCode** and **300+ Codeforces** problems
-- 🌱 Currently deepening my knowledge of **System Design** and **Spring AI**
+Built three Spring Boot microservices for API proxying, tenant administration, and request analytics. Each tenant can configure routes, path rewrites, and upstream timeouts. Redis enforces per-route and per-client IP rate limits, while Kafka propagates route changes without gateway restarts and streams request events into MongoDB for analytics. Deployed on AWS EC2 with Docker, Nginx, and HTTPS.
 
----
+[Gateway](https://github.com/Tech-Achintya/gateway-microservice-apigateway) · [API Management](https://github.com/Tech-Achintya/api-mangement-microservice-apigateway) · [Analytics](https://github.com/Tech-Achintya/analytics-microservice-apigateway) · [Admin UI](https://tenent-admin-ui.vercel.app/) · [Storefront Demo](https://instruments-e-commerce-gatekeeper-f.vercel.app/)
 
-## 🛠️ Tech Stack
+### 2. E-Exchange — Student Marketplace
 
-**Languages**
+Cut median read latency by **62.5% (400 ms → 150 ms)** by migrating from MongoDB to PostgreSQL and adding versioned Redis feed caching with cache stampede protection. Built **43 REST endpoints** with separate student and admin authentication, OTP verification, token revocation, and Lua-based rate limiting. Added asynchronous text and image moderation, an admin review workflow, and **42 unit and security test classes**.
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+[Source Code](https://github.com/Tech-Achintya/Eexchange) · [Live Demo](https://eexchange.app.achinty.me/)
 
-**Backend & Frameworks**
+### 3. Collaborative Workspace — Real-Time Code Editor
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+Built a browser-based workspace where multiple users can edit the same document concurrently. Used React, Monaco, and Yjs CRDTs for collaborative editing, with Spring Boot, STOMP over WebSocket, and server-sent events for synchronization and workspace updates. Added OAuth 2.0 sign-in and public and private workspace controls.
 
-**Frontend**
+[Source Code](https://github.com/Tech-Achintya/collaborative-editor) · [Live Demo](https://workspace-collaborative.vercel.app/)
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+### 4. CUIMS Clear — Browser Extension
 
-**Databases**
+A student-built extension for viewing attendance, tracking marks, forecasting semester attendance, and organizing coursework from the browser toolbar. Available for Chrome and Firefox.
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+[Source Code](https://github.com/Tech-Achintya/CUIMS-CLEAR) · [Chrome Web Store](https://chromewebstore.google.com/detail/amlobigbjldbogimakmfndkdaekcdbkf) · [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/cuims-clear/)
 
-**Tools & Deployment**
+### 5. CineSearch — Elasticsearch Movie Search
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+Built a full-stack movie search app to explore how Elasticsearch handles relevance and indexing. It supports autocomplete, fuzzy matching, filters, aggregations, and highlighted results.
 
-**Core Concepts:** Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks · System Design
+[Source Code](https://github.com/Tech-Achintya/elasticsearch-movie-search)
 
----
-## 📌 Featured Projects
+### More Recent Work
 
-### 🧑‍💻 Collaborative Workspace Platform &nbsp;·&nbsp; [Live Demo](https://workspace-collaborative.vercel.app/) &nbsp;·&nbsp; [Source](https://github.com/Tech-Achintya/collaborative-editor)
-A real-time collaborative code editor where multiple users edit the same file simultaneously without conflicts.
-- **Yjs CRDTs** over **WebSocket (STOMP)** and **Server-Sent Events** for conflict-free concurrent editing, with no centralized locking
-- **OAuth2** authentication and a **batched write-behind persistence layer** that efficiently saves workspace and editor state to PostgreSQL
-- Diagnosed and fixed production idle-connection drops by adding **STOMP and SSE heartbeats** to keep long-lived connections alive through the hosting proxy
+| Project | What it explores |
+| --- | --- |
+| [gRPC E-Commerce](https://github.com/Tech-Achintya/grpc-ecommerce) | E-commerce service communication using gRPC and Protocol Buffers. |
+| [Campus Lost & Found](https://github.com/Tech-Achintya/Lost-and-found) | A React, Express, and MongoDB app for reporting and searching campus lost-and-found items. |
+| [Student Management System](https://github.com/Tech-Achintya/Student-management-system) | A student management application built with Java and Spring Boot. |
+| [Personal Portfolio](https://github.com/Tech-Achintya/Tech-Achintya.github.io) | A React and Vite site deployed to GitHub Pages via GitHub Actions. [Visit site](https://achinty.me/) |
 
-`Java` `Spring Boot` `WebSocket/STOMP` `SSE` `Yjs (CRDT)` `OAuth2` `PostgreSQL` `React`
+## Experience
 
----
+**Java Developer Intern · Skill Manthan**  
+May–July 2026
 
-### 🔄 E-Exchange Platform &nbsp;·&nbsp; [Live Demo](https://frontend-eexchange.vercel.app/) &nbsp;·&nbsp; [Source](https://github.com/Tech-Achintya/Eexchange)
-A full-stack marketplace where users can list items and exchange them with others.
-- **JWT-based authentication** with user-based access control over item visibility and interactions
-- Item discovery, search and filtering for finding relevant listings
-- REST APIs integrated with the frontend for authentication, item management and marketplace interactions
+- Developed REST API features for product, user, and order modules using Java, Spring Boot, Hibernate, and PostgreSQL.
+- Secured endpoints with Spring Security, JWT, role-based access control, BCrypt password hashing, and request validation.
+- Reviewed code with teammates and helped diagnose backend defects.
 
-`Java` `Spring Boot` `Spring Security` `JWT` `PostgreSQL` `React`
+## Technical Skills
 
----
+| Area | Technologies |
+| --- | --- |
+| Languages | Java, C++, JavaScript, Python |
+| Backend | Spring Boot, Spring Security, Hibernate, JPA, REST APIs, Node.js, Express.js |
+| Databases and caching | PostgreSQL, MySQL, MongoDB, Redis, Lua, Flyway |
+| Distributed and real-time systems | Microservices, Apache Kafka, event-driven architecture, WebSocket, STOMP, SSE |
+| Cloud and DevOps | AWS EC2, Amazon S3, Docker, Nginx, GitHub Actions |
+| Frontend and tools | React, Git, Maven, Gradle, Postman |
 
-### 🗳️ [Voting Poll App](https://github.com/Tech-Achintya/voting-poll)
-A voting and poll web application built with **React** and **Spring Boot**.
+## Achievements
 
-### 💬 [Real-Time Chat App](https://github.com/Tech-Achintya/real-time-chat-App)
-A small-scale real-time chat application built with **WebSockets**.
+- **LeetCode Knight** with a peak contest rating of **1,902**, **1,500+ problems solved**, and **global rank 575** in Weekly Contest 503. [LeetCode profile](https://leetcode.com/u/_yeahSure_/)
+- Solved **300+** competitive programming problems on Codeforces. [Contest solutions](https://github.com/Tech-Achintya/CodeForces-Contest)
+- Ranked in the **top 1% of 4,000+ students** in the university-level AMCAT.
+- **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional**, earned August 2025.
 
-### ✅ [ToDo using Spring Boot](https://github.com/Tech-Achintya/ToDo-using-spring-boot)
-A task manager backed by a Spring Boot REST API.
+## Education
 
-### 🍱 [Food Rescue](https://github.com/Tech-Achintya/Food_rescue) &nbsp;|&nbsp; 🏠 [EstateSite](https://github.com/Tech-Achintya/EstateSite) &nbsp;|&nbsp; 🪪 [GitHub OctoCard](https://github.com/Tech-Achintya/WebDevProject2)
-Web projects covering food-donation, real estate listings, and a GitHub profile card built with the GitHub API.
-
----
-
-## 💼 Experience
-
-**Java Intern, Skill Manthan** &nbsp;·&nbsp; *May 2026 – July 2026*
-- Built a production-style **E-Commerce application** with Java, Spring Boot, Hibernate and PostgreSQL, following layered architecture and REST design
-- Implemented **Spring Security + JWT** authentication with **role-based access control**, plus **BCrypt** password hashing and request validation
-- Worked across product, user and order modules, taking part in debugging and code reviews
-
----
-
-## 🏆 Achievements
-
-- 🥷 **LeetCode Knight**, peak rating **1902**
-- 🌍 **Global Rank 575** in LeetCode Weekly Contest 503
-- 💯 **900+** problems solved on LeetCode and **300+** on Codeforces
-- 📊 Top **1%** in university-level AMCAT among 4000+ students
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Tech-Achintya&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tech-Achintya&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Tech-Achintya&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
----
-
-## 📫 Let's Connect
-
-I'm open to **backend / Java developer internships** and collaboration on interesting projects. Reach me at **achintya26022006@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/achintya-srivastava-9a5447326/).
-
-<p align="center"><i>"Just give me the problem!" 😄</i></p>
+**Chandigarh University** · B.E. in Computer Science and Engineering  
+July 2024–May 2028 (expected) · CGPA **8.01/10**
